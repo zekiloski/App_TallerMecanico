@@ -1,0 +1,73 @@
+{
+  "_info": "Siluetas vistas desde arriba (frente hacia arriba) para el diagrama de daños. Coordenadas en un viewBox de 200x400. La usan el frontend y los PDF.",
+  "auto": {
+    "nombre": "Auto",
+    "contorno": "M60 20 Q100 6 140 20 L160 62 L162 338 Q160 382 100 386 Q40 382 38 338 L40 62 Z",
+    "detalles": [
+      "M58 112 Q100 98 142 112 L134 152 L66 152 Z",
+      "M66 158 L134 158 L134 268 L66 268 Z",
+      "M66 274 L134 274 L142 312 Q100 322 58 312 Z",
+      "M44 40 Q60 26 76 30",
+      "M156 40 Q140 26 124 30"
+    ],
+    "ruedas": ["M26 72 h12 v50 h-12 Z", "M162 72 h12 v50 h-12 Z", "M26 282 h12 v50 h-12 Z", "M162 282 h12 v50 h-12 Z"]
+  },
+  "camioneta": {
+    "nombre": "Camioneta",
+    "contorno": "M58 14 Q100 2 142 14 L162 56 L164 386 L36 386 L38 56 Z",
+    "detalles": [
+      "M56 100 Q100 86 144 100 L136 138 L64 138 Z",
+      "M64 144 L136 144 L136 214 L64 214 Z",
+      "M46 228 L154 228 L154 376 L46 376 Z",
+      "M58 240 L142 240 L142 364 L58 364 Z"
+    ],
+    "ruedas": ["M22 64 h14 v54 h-14 Z", "M164 64 h14 v54 h-14 Z", "M22 290 h14 v54 h-14 Z", "M164 290 h14 v54 h-14 Z"]
+  },
+  "moto": {
+    "nombre": "Moto",
+    "contorno": "M86 96 L114 96 L124 120 L120 196 L116 290 L84 290 L80 196 L76 120 Z",
+    "detalles": [
+      "M44 100 L156 100 L156 112 L44 112 Z",
+      "M82 124 Q100 114 118 124 L116 190 L84 190 Z",
+      "M86 196 L114 196 L112 282 L88 282 Z",
+      "M92 44 L108 44 L104 96 L96 96 Z"
+    ],
+    "ruedas": ["M90 14 h20 v74 h-20 Z", "M88 298 h24 v86 h-24 Z"]
+  },
+  "camion": {
+    "nombre": "Camión",
+    "contorno": "M44 14 L156 14 L160 112 L132 112 L132 386 L68 386 L68 112 L40 112 Z",
+    "detalles": [
+      "M52 22 L148 22 L148 52 L52 52 Z",
+      "M100 252 m-30 0 a30 30 0 1 0 60 0 a30 30 0 1 0 -60 0",
+      "M74 120 L126 120"
+    ],
+    "ruedas": [
+      "M26 40 h14 v50 h-14 Z", "M160 40 h14 v50 h-14 Z",
+      "M24 260 h14 v50 h-14 Z", "M40 260 h14 v50 h-14 Z", "M146 260 h14 v50 h-14 Z", "M162 260 h14 v50 h-14 Z",
+      "M24 322 h14 v50 h-14 Z", "M40 322 h14 v50 h-14 Z", "M146 322 h14 v50 h-14 Z", "M162 322 h14 v50 h-14 Z"
+    ]
+  },
+  "acoplado": {
+    "nombre": "Acoplado / semi",
+    "contorno": "M40 10 L160 10 L160 390 L40 390 Z",
+    "detalles": [
+      "M100 46 m-9 0 a9 9 0 1 0 18 0 a9 9 0 1 0 -18 0",
+      "M40 120 L160 120",
+      "M52 140 L52 170 M148 140 L148 170"
+    ],
+    "ruedas": [
+      "M22 230 h12 v44 h-12 Z", "M166 230 h12 v44 h-12 Z",
+      "M22 284 h12 v44 h-12 Z", "M166 284 h12 v44 h-12 Z",
+      "M22 338 h12 v44 h-12 Z", "M166 338 h12 v44 h-12 Z"
+    ]
+  },
+  "tiposDano": {
+    "golpe": { "nombre": "Golpe", "color": "#dc2626" },
+    "abolladura": { "nombre": "Abolladura", "color": "#ea580c" },
+    "rayon": { "nombre": "Rayón", "color": "#2563eb" },
+    "rotura": { "nombre": "Rotura", "color": "#7c3aed" },
+    "faltante": { "nombre": "Faltante", "color": "#0f172a" },
+    "oxido": { "nombre": "Óxido", "color": "#a16207" }
+  }
+}
